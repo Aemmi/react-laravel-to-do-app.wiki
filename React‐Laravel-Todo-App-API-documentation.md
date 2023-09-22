@@ -1,13 +1,13 @@
-API Documentation for my react-laravel todo app
-Author: Emmanuel Ayeh
+# API Documentation for my react-laravel todo app
+**Author:** Emmanuel Ayeh
 
-Base URL
+### Base URL
 The base URL for all API endpoints is: https://127.0.0.1/api
 
-Authentication
+### Authentication
 To access protected routes, you need to authenticate using a token obtained by logging in or registering.
 
-Register a New User
+### Register a New User
 Endpoint: /auth/register
 Method: POST
 Description: Register a new user.
@@ -16,7 +16,7 @@ name (string, required): User's name.
 email (string, required): User's email.
 password (string, required): User's password.
 
-Example Request:
+### Example Request:
 http
 
 `POST /api/auth/register`
@@ -47,21 +47,22 @@ http
     `"password": "securepassword"`
 `}`
 
-Response:
+### Response:
 status (string): "success" or "error."
 message (string): A message describing the result.
 data (object): Contains user information and authentication token.
 
-Log Out
+### Log Out
 Endpoint: /todos/logout
 Method: POST
 Description: Log out the authenticated user.
 Authorization Header: Bearer <token>
-Example Request:
+
+### Example Request:
 http
 
-POST /api/todos/logout
-Authorization: Bearer <your-auth-token>
+`POST /api/todos/logout`
+`Authorization: Bearer <your-auth-token>`
 ### Response:
 status (string): "success" or "error."
 message (string): A message describing the result.
